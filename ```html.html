@@ -1,0 +1,1552 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Name | Student Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">YN.</div>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#goals">Goals</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-content">
+
+            <div class="tag">Student • Developer • Learner</div>
+
+            <h1 id="heroTitle">
+                Hi, I'm <span>Your Name.</span>
+            </h1>
+
+            <p id="heroText">
+                I'm a student passionate about technology, creativity,
+                and building projects that solve real-world problems.
+            </p>
+
+            <!-- Requirement 1: Button changes content -->
+            <div class="buttons">
+                <button
+                    type="button"
+                    id="changeMessageButton"
+                    class="btn btn-primary"
+                >
+                    Learn More About Me
+                </button>
+
+                <a href="#contact" class="btn btn-secondary">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- About -->
+    <section id="about">
+
+        <div class="section-title">
+            <small>01 — About</small>
+            <h2>Who I Am</h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-text">
+                <p>
+                    I'm a student currently exploring the world of technology
+                    and software development. I enjoy learning new skills,
+                    creating projects, and challenging myself to improve.
+                </p>
+
+                <br>
+
+                <p>
+                    My goal is to continue developing my skills while working
+                    on meaningful projects and gaining experience.
+                </p>
+            </div>
+
+            <div class="skills">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Python</div>
+                <div class="skill">Git</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Teamwork</div>
+                <div class="skill">Communication</div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <div class="section-title">
+            <small>02 — Projects</small>
+            <h2>Things I've Built</h2>
+        </div>
+
+        <div class="projects">
+
+            <div class="project">
+                <div class="project-number">PROJECT 01</div>
+
+                <h3>Personal Website</h3>
+
+                <p>
+                    A responsive personal website created to showcase
+                    my work, skills, and interests.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+
+            <div class="project">
+                <div class="project-number">PROJECT 02</div>
+
+                <h3>Student App</h3>
+
+                <p>
+                    A simple application designed to help students organize
+                    assignments, tasks, and deadlines.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Programming</span>
+                </div>
+            </div>
+
+
+            <div class="project">
+                <div class="project-number">PROJECT 03</div>
+
+                <h3>Data Dashboard</h3>
+
+                <p>
+                    An interactive dashboard created to visualize and
+                    understand information through data.
+                </p>
+
+                <div class="project-tech">
+                    <span>JavaScript</span>
+                    <span>Data</span>
+                </div>
+            </div>
+
+
+            <div class="project">
+                <div class="project-number">PROJECT 04</div>
+
+                <h3>Coming Soon</h3>
+
+                <p>
+                    I'm always working on new ideas. Check back soon
+                    to see what I build next.
+                </p>
+
+                <div class="project-tech">
+                    <span>Future Project</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Dynamic List -->
+    <section id="goals">
+
+        <div class="section-title">
+            <small>03 — Goals</small>
+            <h2>My Learning Goals</h2>
+        </div>
+
+        <p class="about-text">
+            Use the form below to add new goals to my learning list.
+        </p>
+
+        <div class="goal-form">
+
+            <label for="goalInput">
+                Add a new learning goal:
+            </label>
+
+            <div class="buttons">
+
+                <input
+                    type="text"
+                    id="goalInput"
+                    placeholder="Example: Learn React"
+                    aria-label="New learning goal"
+                >
+
+                <button
+                    type="button"
+                    id="addGoalButton"
+                    class="btn btn-primary"
+                >
+                    Add Goal
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- JavaScript will add list items here -->
+        <ul id="goalList" class="goal-list">
+            <li>Improve my JavaScript skills</li>
+            <li>Build more web projects</li>
+            <li>Learn new programming languages</li>
+        </ul>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <div class="section-title">
+            <small>04 — Contact</small>
+            <h2>Let's Connect</h2>
+        </div>
+
+        <p class="about-text">
+            Interested in my work or want to get in touch?
+            Feel free to reach out.
+        </p>
+
+        <!-- Requirement 2: Style changes on input -->
+        <div class="contact-demo">
+
+            <label for="nameInput">
+                Type your name:
+            </label>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name"
+            >
+
+            <p id="namePreview">
+                Your name will appear here.
+            </p>
+
+        </div>
+
+        <div class="buttons">
+
+            <a
+                href="mailto:youremail@example.com"
+                class="btn btn-primary"
+            >
+                Email Me
+            </a>
+
+            <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+            >
+                GitHub
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Your Name. All rights reserved.
+    </footer>
+
+
+    <script>
+
+        /* ==========================================
+           REQUIREMENT 1:
+           BUTTON CHANGES CONTENT
+        ========================================== */
+
+        const changeMessageButton =
+            document.querySelector("#changeMessageButton");
+
+        const heroText =
+            document.querySelector("#heroText");
+
+        changeMessageButton.addEventListener("click", function () {
+
+            heroText.textContent =
+                "Thanks for visiting my portfolio! I'm currently learning JavaScript and building new projects to improve my development skills.";
+
+            changeMessageButton.textContent =
+                "Thanks for Visiting!";
+
+        });
+
+
+        /* ==========================================
+           REQUIREMENT 2:
+           STYLE CHANGES ON INPUT
+        ========================================== */
+
+        const nameInput =
+            document.querySelector("#nameInput");
+
+        const namePreview =
+            document.querySelector("#namePreview");
+
+        nameInput.addEventListener("input", function () {
+
+            const enteredName = nameInput.value.trim();
+
+            if (enteredName === "") {
+
+                namePreview.textContent =
+                    "Your name will appear here.";
+
+                namePreview.style.fontWeight = "normal";
+                namePreview.style.fontSize = "16px";
+
+            } else {
+
+                namePreview.textContent =
+                    "Nice to meet you, " + enteredName + "!";
+
+                // Change CSS styles in real time
+                namePreview.style.fontWeight = "bold";
+                namePreview.style.fontSize = "24px";
+                namePreview.style.letterSpacing = "1px";
+
+            }
+
+        });
+
+
+        /* ==========================================
+           REQUIREMENT 3:
+           DYNAMIC LIST
+        ========================================== */
+
+        const goalInput =
+            document.querySelector("#goalInput");
+
+        const addGoalButton =
+            document.querySelector("#addGoalButton");
+
+        const goalList =
+            document.querySelector("#goalList");
+
+
+        addGoalButton.addEventListener("click", function () {
+
+            const goalText = goalInput.value.trim();
+
+            // Don't add an empty item
+            if (goalText === "") {
+                return;
+            }
+
+
+            // Create a new list item
+            const newGoal = document.createElement("li");
+
+            newGoal.textContent = goalText;
+
+
+            // Create a remove button
+            const removeButton =
+                document.createElement("button");
+
+            removeButton.textContent = "Remove";
+
+            removeButton.type = "button";
+            removeButton.className = "remove-button";
+
+
+            // Remove the list item when clicked
+            removeButton.addEventListener("click", function () {
+
+                newGoal.remove();
+
+            });
+
+
+            // Add the button to the list item
+            newGoal.appendChild(removeButton);
+
+
+            // Add the new list item to the page
+            goalList.appendChild(newGoal);
+
+
+            // Clear the input
+            goalInput.value = "";
+
+            // Return focus to the input for keyboard users
+            goalInput.focus();
+
+        });
+
+
+        /* ==========================================
+           ALLOW ENTER TO ADD A GOAL
+           This improves keyboard accessibility.
+        ========================================== */
+
+        goalInput.addEventListener("keydown", function (event) {
+
+            if (event.key === "Enter") {
+
+                event.preventDefault();
+
+                addGoalButton.click();
+
+            }
+
+        });
+
+
+        /* ==========================================
+           ALLOW ENTER TO UPDATE NAME
+           The input already updates on every keystroke,
+           so no extra click is required.
+        ========================================== */
+
+    </script>
+
+</body>
+```
+ }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(247, 247, 248, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 18px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            color: #000;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            max-width: 1100px;
+            margin: auto;
+            padding: 150px 25px 80px;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 7px 13px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 20px;
+            background: white;
+        }
+
+        .hero h1 {
+            font-size: clamp(48px, 8vw, 85px);
+            line-height: 1;
+            letter-spacing: -4px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #777;
+        }
+
+        .hero p {
+            max-width: 600px;
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: #171717;
+            color: white;
+            border: 1px solid #171717;
+        }
+
+        .btn-primary:hover,
+        .btn-primary:focus {
+            background: #333;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            border: 1px solid #ddd;
+            color: #171717;
+            background: white;
+        }
+
+        .btn-secondary:hover,
+        .btn-secondary:focus {
+            background: #eee;
+        }
+
+        /* Sections */
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 100px 25px;
+        }
+
+        .section-title {
+            margin-bottom: 45px;
+        }
+
+        .section-title small {
+            color: #888;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            letter-spacing: -2px;
+            margin-top: 8px;
+        }
+
+        /* About */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .about-text {
+            color: #666;
+            font-size: 17px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-content: flex-start;
+        }
+
+        .skill {
+            background: white;
+            border: 1px solid #e3e3e3;
+            padding: 10px 15px;
+            border-radius: 7px;
+            font-size: 14px;
+        }
+
+        /* DOM Interaction */
+        .skills-toggle {
+            margin-bottom: 15px;
+        }
+
+        .skills.hidden {
+            display: none;
+        }
+
+        /* Projects */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .project {
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 14px;
+            padding: 30px;
+            transition: 0.25s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: #bbb;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+        }
+
+        .project-number {
+            color: #999;
+            font-size: 13px;
+            margin-bottom: 35px;
+        }
+
+        .project h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .project p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .project-tech {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .project-tech span {
+            font-size: 12px;
+            background: #f2f2f2;
+            padding: 6px 9px;
+            border-radius: 5px;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #171717;
+            font-weight: bold;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .project-link:hover,
+        .project-link:focus {
+            text-decoration: underline;
+        }
+
+        /* Achievements */
+        .achievements {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .achievement {
+            background: #171717;
+            color: white;
+            padding: 30px;
+            border-radius: 14px;
+        }
+
+        .achievement .icon {
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .achievement h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .achievement p {
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* Education */
+        .timeline {
+            border-left: 2px solid #ddd;
+            padding-left: 30px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 35px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #171717;
+            border-radius: 50%;
+            left: -36px;
+            top: 7px;
+        }
+
+        .timeline-item span {
+            color: #888;
+            font-size: 13px;
+        }
+
+        .timeline-item h3 {
+            margin: 5px 0;
+            font-size: 20px;
+        }
+
+        .timeline-item p {
+            color: #666;
+        }
+
+        /* Contact */
+        .contact {
+            background: #171717;
+            color: white;
+            max-width: none;
+        }
+
+        .contact-inner {
+            max-width: 1100px;
+            margin: auto;
+            padding: 100px 25px;
+        }
+
+        .contact h2 {
+            font-size: clamp(40px, 7vw, 70px);
+            letter-spacing: -3px;
+            max-width: 700px;
+            line-height: 1;
+            margin-bottom: 25px;
+        }
+
+        .contact p {
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        .contact a {
+            color: white;
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 650px;
+            margin-top: 40px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #555;
+            border-radius: 7px;
+            background: white;
+            color: #171717;
+            font-family: inherit;
+            font-size: 15px;
+        }
+
+        .form-group textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: 3px solid #aaa;
+            border-color: white;
+        }
+
+        .error-message {
+            display: block;
+            color: #ffb3b3;
+            font-size: 13px;
+            margin-top: 5px;
+            min-height: 0;
+        }
+
+        .form-success {
+            color: #b7f7c0;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        /* GitHub API */
+        .github-card {
+            max-width: 650px;
+            margin-top: 50px;
+            padding: 25px;
+            background: #222;
+            border: 1px solid #444;
+            border-radius: 12px;
+        }
+
+        .github-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .github-card p {
+            margin-bottom: 15px;
+        }
+
+        .github-status {
+            color: #aaa;
+            margin-top: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: #171717;
+            color: #777;
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #333;
+            font-size: 13px;
+        }
+
+        /* Visible keyboard focus */
+        a:focus,
+        button:focus,
+        input:focus,
+        textarea:focus {
+            outline: 3px solid #777;
+            outline-offset: 2px;
+        }
+
+        /* Mobile */
+        @media (max-width: 750px) {
+            .nav-links {
+                gap: 12px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                letter-spacing: -2px;
+            }
+
+            .about-grid,
+            .projects,
+            .achievements {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 75px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">YN.</div>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-content">
+
+            <div class="tag">Student • Developer • Learner</div>
+
+            <h1>
+                Hi, I'm <span>Your Name.</span>
+            </h1>
+
+            <p>
+                I'm a student passionate about technology, creativity,
+                and building projects that solve real-world problems.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn btn-primary">
+                    View My Projects
+                </a>
+
+                <a href="#contact" class="btn btn-secondary">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- About -->
+    <section id="about">
+
+        <div class="section-title">
+            <small>01 — About</small>
+            <h2>Who I Am</h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-text">
+                <p>
+                    I'm a student currently exploring the world of technology
+                    and software development. I enjoy learning new skills,
+                    creating projects, and challenging myself to improve.
+                </p>
+
+                <br>
+
+                <p>
+                    My goal is to continue developing my skills while working
+                    on meaningful projects and gaining experience.
+                </p>
+            </div>
+
+            <div>
+                <!-- DOM INTERACTION -->
+                <button
+                    type="button"
+                    id="skillsToggle"
+                    class="btn btn-primary skills-toggle"
+                    aria-expanded="true"
+                    aria-controls="skillsList"
+                >
+                    Hide My Skills
+                </button>
+
+                <div class="skills" id="skillsList">
+                    <div class="skill">HTML</div>
+                    <div class="skill">CSS</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">Python</div>
+                    <div class="skill">Git</div>
+                    <div class="skill">Problem Solving</div>
+                    <div class="skill">Teamwork</div>
+                    <div class="skill">Communication</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <div class="section-title">
+            <small>02 — Projects</small>
+            <h2>Things I've Built</h2>
+        </div>
+
+        <div class="projects">
+
+            <div class="project">
+                <div class="project-number">PROJECT 01</div>
+
+                <h3>Personal Website</h3>
+
+                <p>
+                    A responsive personal website created to showcase
+                    my work, skills, and interests.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+            </div>
+
+
+            <div class="project">
+                <div class="project-number">PROJECT 02</div>
+
+                <h3>Student App</h3>
+
+                <p>
+                    A simple application designed to help students organize
+                    assignments, tasks, and deadlines.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Programming</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+            </div>
+
+
+            <div class="project">
+                <div class="project-number">PROJECT 03</div>
+
+                <h3>Data Dashboard</h3>
+
+                <p>
+                    An interactive dashboard created to visualize and
+                    understand information through data.
+                </p>
+
+                <div class="project-tech">
+                    <span>JavaScript</span>
+                    <span>Data</span>
+                </div>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+            </div>
+
+
+            <div class="project">
+                <div class="project-number">PROJECT 04</div>
+
+                <h3>Coming Soon</h3>
+
+                <p>
+                    I'm always working on new ideas. Check back soon
+                    to see what I build next.
+                </p>
+
+                <div class="project-tech">
+                    <span>Future Project</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Achievements -->
+    <section id="achievements">
+
+        <div class="section-title">
+            <small>03 — Achievements</small>
+            <h2>What I've Accomplished</h2>
+        </div>
+
+        <div class="achievements">
+
+            <div class="achievement">
+                <div class="icon">🏆</div>
+                <h3>Academic Achievement</h3>
+                <p>
+                    Add your academic award, honor roll,
+                    GPA achievement, or other accomplishment here.
+                </p>
+            </div>
+
+
+            <div class="achievement">
+                <div class="icon">💻</div>
+                <h3>Competition</h3>
+                <p>
+                    Add a hackathon, coding competition,
+                    science fair, or other competition.
+                </p>
+            </div>
+
+
+            <div class="achievement">
+                <div class="icon">⭐</div>
+                <h3>Certification</h3>
+                <p>
+                    Add certifications, courses, leadership
+                    awards, or other accomplishments.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Education -->
+    <section>
+
+        <div class="section-title">
+            <small>04 — Education</small>
+            <h2>My Education</h2>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span>2024 — Present</span>
+                <h3>Your School Name</h3>
+                <p>
+                    Student • Your Grade / Program
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <span>Previous Years</span>
+                <h3>Previous School</h3>
+                <p>
+                    Add relevant information about your previous education.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact -->
+    <div class="contact" id="contact">
+
+        <div class="contact-inner">
+
+            <h2>
+                Let's connect.
+            </h2>
+
+            <p>
+                Interested in my work or want to get in touch?
+                Feel free to reach out.
+            </p>
+
+            <!-- FORM VALIDATION -->
+            <form id="contactForm" class="contact-form" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Name *</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        autocomplete="name"
+                        aria-describedby="nameError"
+                        required
+                    >
+
+                    <span
+                        id="nameError"
+                        class="error-message"
+                        role="alert"
+                    ></span>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        autocomplete="email"
+                        aria-describedby="emailError"
+                        required
+                    >
+
+                    <span
+                        id="emailError"
+                        class="error-message"
+                        role="alert"
+                    ></span>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        aria-describedby="messageError"
+                        required
+                    ></textarea>
+
+                    <span
+                        id="messageError"
+                        class="error-message"
+                        role="alert"
+                    ></span>
+                </div>
+
+
+                <button type="submit" class="btn btn-secondary">
+                    Send Message
+                </button>
+
+                <p
+                    id="formSuccess"
+                    class="form-success"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+
+            <!-- BONUS API -->
+            <div class="github-card">
+
+                <h3>GitHub Profile</h3>
+
+                <p>
+                    This information is loaded using the GitHub API.
+                </p>
+
+                <button
+                    type="button"
+                    id="githubButton"
+                    class="btn btn-secondary"
+                >
+                    Load GitHub Profile
+                </button>
+
+                <div
+                    id="githubResult"
+                    class="github-status"
+                    aria-live="polite"
+                ></div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        © 2026 Your Name. All rights reserved.
+    </footer>
+
+
+    <script>
+
+        /* ==========================================
+           DOM INTERACTION
+           Show/Hide Skills
+        ========================================== */
+
+        const skillsToggle = document.querySelector("#skillsToggle");
+        const skillsList = document.querySelector("#skillsList");
+
+        skillsToggle.addEventListener("click", function () {
+
+            const isHidden = skillsList.classList.toggle("hidden");
+
+            skillsToggle.textContent = isHidden
+                ? "Show My Skills"
+                : "Hide My Skills";
+
+            skillsToggle.setAttribute(
+                "aria-expanded",
+                String(!isHidden)
+            );
+
+        });
+
+
+        /* ==========================================
+           SMOOTH NAVIGATION
+        ========================================== */
+
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+            link.addEventListener("click", function(event) {
+
+                const target = document.querySelector(
+                    this.getAttribute("href")
+                );
+
+                if (target) {
+                    event.preventDefault();
+
+                    target.scrollIntoView({
+                        behavior: "smooth"
+                    });
+                }
+
+            });
+
+        });
+
+
+        /* ==========================================
+           FORM VALIDATION
+        ========================================== */
+
+        const contactForm = document.querySelector("#contactForm");
+
+        const nameInput = document.querySelector("#name");
+        const emailInput = document.querySelector("#email");
+        const messageInput = document.querySelector("#message");
+
+        const nameError = document.querySelector("#nameError");
+        const emailError = document.querySelector("#emailError");
+        const messageError = document.querySelector("#messageError");
+
+        const formSuccess = document.querySelector("#formSuccess");
+
+
+        function validateName() {
+
+            if (nameInput.value.trim() === "") {
+
+                nameError.textContent = "Please enter your name.";
+                nameInput.setAttribute("aria-invalid", "true");
+
+                return false;
+            }
+
+            nameError.textContent = "";
+            nameInput.removeAttribute("aria-invalid");
+
+            return true;
+        }
+
+
+        function validateEmail() {
+
+            const emailValue = emailInput.value.trim();
+
+            if (emailValue === "") {
+
+                emailError.textContent = "Please enter your email address.";
+                emailInput.setAttribute("aria-invalid", "true");
+
+                return false;
+            }
+
+            const emailPattern =
+                /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!emailPattern.test(emailValue)) {
+
+                emailError.textContent =
+                    "Please enter a valid email address.";
+
+                emailInput.setAttribute("aria-invalid", "true");
+
+                return false;
+            }
+
+            emailError.textContent = "";
+            emailInput.removeAttribute("aria-invalid");
+
+            return true;
+        }
+
+
+        function validateMessage() {
+
+            if (messageInput.value.trim() === "") {
+
+                messageError.textContent =
+                    "Please enter a message.";
+
+                messageInput.setAttribute("aria-invalid", "true");
+
+                return false;
+            }
+
+            messageError.textContent = "";
+            messageInput.removeAttribute("aria-invalid");
+
+            return true;
+        }
+
+
+        /* Validate while the user corrects the fields */
+
+        nameInput.addEventListener("input", validateName);
+
+        emailInput.addEventListener("input", validateEmail);
+
+        messageInput.addEventListener("input", validateMessage);
+
+
+        /* Validate when the form is submitted */
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            formSuccess.textContent = "";
+
+            const validName = validateName();
+            const validEmail = validateEmail();
+            const validMessage = validateMessage();
+
+            if (validName && validEmail && validMessage) {
+
+                formSuccess.textContent =
+                    "Thank you! Your message has been submitted successfully.";
+
+                contactForm.reset();
+
+                nameInput.removeAttribute("aria-invalid");
+                emailInput.removeAttribute("aria-invalid");
+                messageInput.removeAttribute("aria-invalid");
+
+                nameError.textContent = "";
+                emailError.textContent = "";
+                messageError.textContent = "";
+
+            }
+
+        });
+
+
+        /* ==========================================
+           BONUS API FETCH
+           GitHub Public API
+        ========================================== */
+
+        const githubButton = document.querySelector("#githubButton");
+        const githubResult = document.querySelector("#githubResult");
+
+
+        githubButton.addEventListener("click", async function() {
+
+            githubResult.textContent = "Loading GitHub profile...";
+
+            try {
+
+                const response = await fetch(
+                    "https://api.github.com/users/github"
+                );
+
+                if (!response.ok) {
+                    throw new Error("Unable to load GitHub profile.");
+                }
+
+                const data = await response.json();
+
+                githubResult.innerHTML = `
+                    <strong>${data.name || data.login}</strong><br>
+                    Username: ${data.login}<br>
+                    Public repositories: ${data.public_repos}<br>
+                    Followers: ${data.followers}<br>
+                    <a
+                        href="${data.html_url}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View GitHub Profile
+                    </a>
+                `;
+
+            } catch (error) {
+
+                githubResult.textContent =
+                    "Sorry, the GitHub profile could not be loaded. Please try again.";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
+```
